@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <path d="M50 3 L91 18 L86 73 L50 97 L14 73 L9 18 Z"
+        fill="#071a33" stroke="#d9ae61" stroke-width="4"/>
+  <text x="50" y="61"
+        text-anchor="middle"
+        font-family="Georgia, serif"
+        font-size="34"
+        font-weight="bold"
+        fill="#f1d59b">SK</text>
+</svg>
